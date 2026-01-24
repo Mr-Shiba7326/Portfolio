@@ -1,172 +1,202 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shiba Sundar Das | Portfolio</title>
-  <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-      background: linear-gradient(135deg, #0a0a0a, #1a1a1a, #000000);
-      color: white;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-    }
-
-    header {
-      text-align: center;
-      padding: 50px 20px 30px;
-      background: linear-gradient(90deg, #0f0f0f, #111, #0f0f0f);
-      border-bottom: 2px solid #00b4d8;
-    }
-
-    header img {
-      width: 140px;
-      height: 140px;
-      border-radius: 50%;
-      border: 3px solid #00b4d8;
-      object-fit: cover;
-      margin-bottom: 15px;
-      box-shadow: 0 0 20px rgba(0, 180, 216, 0.6);
-    }
-
-    header h1 {
-      font-size: 2.4rem;
-      color: #00b4d8;
-      margin: 0;
-    }
-
-    header p {
-      color: #aaa;
-      font-size: 1.1rem;
-    }
-
-    .container {
-      max-width: 1000px;
-      margin: 40px auto;
-      padding: 20px;
-    }
-
-    .section {
-      background: #111;
-      border: 1px solid #222;
-      border-radius: 10px;
-      padding: 20px 30px;
-      margin-bottom: 25px;
-      box-shadow: 0 0 10px rgba(0, 180, 216, 0.3);
-      transition: transform 0.2s;
-    }
-
-    .section:hover {
-      transform: scale(1.02);
-    }
-
-    .section h2 {
-      color: #00b4d8;
-      border-bottom: 2px solid #00b4d8;
-      padding-bottom: 5px;
-      margin-bottom: 15px;
-    }
-
-    ul {
-      list-style-type: square;
-      padding-left: 20px;
-      color: #ccc;
-    }
-
-    .contact-info p {
-      margin: 5px 0;
-    }
-
-    footer {
-      text-align: center;
-      color: #888;
-      padding: 20px 0;
-      border-top: 1px solid #333;
-      font-size: 0.9rem;
-    }
-
-    a {
-      color: #00b4d8;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 10px 20px;
-      color: white;
-      background: #00b4d8;
-      border: none;
-      border-radius: 6px;
-      cursor: pointer;
-      margin-top: 10px;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: #0090b1;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureDev | CSE Student Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <!-- 🔹 Replace 'photo.jpg' with your own file name -->
-    <img src="myphoto.jpg" alt="Profile Photo">
-    <h1>Shiba Sundar Das</h1>
-    <p>B.Tech 3rd Year | Computer Science Student<br>Einstein Academy of Technology and Management</p>
-  </header>
 
-  <div class="container">
-    <div class="section">
-      <h2>About Me</h2>
-      <p>I am a passionate Computer Science student eager to apply technical skills in solving real-world problems. I enjoy learning new technologies, building creative web solutions, and exploring programming languages. My goal is to become a skilled software developer contributing to innovative projects.</p>
+    <canvas id="star-canvas"></canvas>
+
+    <nav class="navbar glass">
+        <div class="logo">Dev<span class="neon-text">Space</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn">
+            <i class="fas fa-sun" id="theme-icon"></i>
+        </button>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="https://via.placeholder.com/200" alt="Profile" class="profile-img">
+                <div class="ring"></div>
+            </div>
+            <h1>Hello, I'm <span class="gradient-text">Alex C.</span></h1>
+            <h3>Software Engineer | CSE Student</h3>
+            <p>I am a <span class="typing-text"></span></p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary-btn">View Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section glass-section hidden">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    I'm a 3rd-year Computer Science student passionate about building futuristic web interfaces and solving complex algorithmic problems. 
+                    I blend creativity with logic to create seamless digital experiences.
+                </p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <i class="fas fa-code"></i>
+                        <span>3+ Years Coding</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-rocket"></i>
+                        <span>20+ Projects</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section hidden">
+        <h2 class="section-title">Tech Stack</h2>
+        <div class="skills-grid">
+            <div class="skill-card glass">
+                <i class="fab fa-html5" style="color: #e34c26;"></i>
+                <h3>HTML5</h3>
+                <div class="progress-bar"><div class="progress" style="width: 95%"></div></div>
+            </div>
+            <div class="skill-card glass">
+                <i class="fab fa-css3-alt" style="color: #264de4;"></i>
+                <h3>CSS3</h3>
+                <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-card glass">
+                <i class="fab fa-js" style="color: #f7df1e;"></i>
+                <h3>JavaScript</h3>
+                <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-card glass">
+                <i class="fas fa-database" style="color: #4DB33D;"></i>
+                <h3>SQL</h3>
+                <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-card glass">
+                <i class="fab fa-git-alt" style="color: #F1502F;"></i>
+                <h3>Git</h3>
+                <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+            </div>
+             <div class="skill-card glass">
+                <i class="fas fa-brain" style="color: #a259ff;"></i>
+                <h3>DSA</h3>
+                <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section hidden">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card glass">
+                <div class="card-img" style="background: linear-gradient(45deg, #1a1a2e, #16213e);"></div>
+                <div class="card-info">
+                    <h3>AI Chat Interface</h3>
+                    <p>A responsive chat UI utilizing OpenAI API.</p>
+                    <div class="tags">
+                        <span>JS</span><span>API</span><span>CSS</span>
+                    </div>
+                    <a href="#" class="btn-sm">View Code</a>
+                </div>
+            </div>
+            <div class="project-card glass">
+                <div class="card-img" style="background: linear-gradient(45deg, #0f0c29, #302b63);"></div>
+                <div class="card-info">
+                    <h3>Space E-Commerce</h3>
+                    <p>Full stack shopping platform for futuristic gadgets.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>SQL</span><span>JS</span>
+                    </div>
+                    <a href="#" class="btn-sm">View Code</a>
+                </div>
+            </div>
+            <div class="project-card glass">
+                <div class="card-img" style="background: linear-gradient(45deg, #240b36, #c31432);"></div>
+                <div class="card-info">
+                    <h3>Algo Visualizer</h3>
+                    <p>Visualizing sorting algorithms in real-time.</p>
+                    <div class="tags">
+                        <span>Algorithms</span><span>Canvas</span>
+                    </div>
+                    <a href="#" class="btn-sm">View Code</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section glass-section hidden">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <form id="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" required>
+                    <label for="name">Name</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label for="email">Email</label>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="5" required></textarea>
+                    <label for="message">Message</label>
+                </div>
+                <button type="submit" class="btn primary-btn">Send Message</button>
+            </form>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FutureDev. Crafted with Cosmic Energy.</p>
+    </footer>
+
+    <div class="chatbot-container">
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <span>AI Assistant</span>
+                <button id="close-chat"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-body" id="chat-body">
+                <div class="bot-msg">Hello! I am your portfolio assistant. Ask me anything!</div>
+                <div class="quick-replies">
+                    <button onclick="sendQuickReply('who are you')">Who are you?</button>
+                    <button onclick="sendQuickReply('skills')">Skills</button>
+                    <button onclick="sendQuickReply('projects')">Projects</button>
+                    <button onclick="sendQuickReply('contact')">Contact</button>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Type a message...">
+                <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button id="chat-toggle" class="chat-btn">
+            <i class="fas fa-robot"></i>
+        </button>
     </div>
 
-    <div class="section">
-      <h2>Technical Skills</h2>
-      <ul>
-        <li>C</li>
-        <li>Java</li>
-        <li>Python</li>
-        <li>Web Development (HTML, CSS, JavaScript)</li>
-      </ul>
-    </div>
-
-    <div class="section">
-      <h2>Projects</h2>
-      <h3>1. Libray Management System</h3>
-      <p><strong>Tools Used:</strong> HTML,CSS,React js,Express js,Node js,Mongodb</p>
-      <p>A Mern stack based website for managing Libray,Manage student data, and manage book issue.</p>
-
-      <h3>2. Personal Portfolio Website</h3>
-      <p><strong>Tools Used:</strong> HTML, CSS, JavaScript</p>
-      <p>A responsive portfolio website showcasing my skills, education, and projects.</p>
-    </div>
-
-    <div class="section">
-      <h2>Achievements</h2>
-      <ul>
-        <li>Participated in coding competitions at college level</li>
-        <li>Completed Python programming course</li>
-        <li>Attended Web Development workshop</li>
-      </ul>
-    </div>
-
-    <div class="section contact-info">
-      <h2>Contact</h2>
-      <p>📧 Email: <a href="mailto:shibasundardas96@gmail.com">shibasundardas96@gmail.com</a></p>
-      <p>📞 Phone: 7326838030</p>
-      <!-- <button class="btn" onclick="alert('You can add your resume download link here!')">Download Resume</button> -->
-    </div>
-  </div>
-
-  <footer>
-    © 2025 Shiba Sundar Das | Portfolio Website
-  </footer>
+    <script src="script.js"></script>
 </body>
-</html>
+</html>            
