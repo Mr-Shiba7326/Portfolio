@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // --- 2. TYPING ANIMATION ---
     const textElement = document.querySelector(".typing-text");
-    const roles = ["Web Developer", "Problem Solver", "AI Enthusiast", "CSE Student"];
+    const roles = ["Web Developer", "Problem Solver", "Enthusiast", "CSE Student"];
     let roleIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
@@ -110,13 +110,13 @@ document.addEventListener("DOMContentLoaded", () => {
         let response = "";
 
         if (msg.includes("who") || msg.includes("hi") || msg.includes("hello")) {
-            response = "I'm Alex, a CSE student and web developer who loves building cool things!";
+            response = "I'm Shiba, a CSE student and web developer who loves building cool things!";
         } else if (msg.includes("skill")) {
             response = "I am proficient in HTML, CSS, JavaScript, SQL, Git, and have strong DSA fundamentals.";
         } else if (msg.includes("project")) {
             response = "Check out the 'Projects' section above! I've built AI chats, E-commerce sites, and Algorithms Visualizers.";
         } else if (msg.includes("contact")) {
-            response = "You can email me at alex@example.com or use the form in the Contact section.";
+            response = "You can email me at shibasundardas96@gmail.com or use the form in the Contact section.";
         } else {
             response = "I'm not sure about that. Try asking about my skills or projects!";
         }
@@ -215,3 +215,11 @@ document.addEventListener("DOMContentLoaded", () => {
     initParticles();
     animateParticles();
 });
+// --- 6. MOBILE NAVBAR TOGGLE ---
+const hamburger = document.querySelector(".hamburger");
+const navLinks = document.querySelector(".nav-links");
+
+hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
